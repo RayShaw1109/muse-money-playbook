@@ -15,4 +15,4 @@ Operator: Shao Lei, Baoji, China. Contact: leishao251@gmail.com
 **[👉 点击购买 Muse Money Playbook — USD 9.90（一次性）](https://checkout.dodopayments.com/buy/pdt_0NurHfGJYJwvryPZPz8Ta?quantity=1)**
 
 付款后凭订单号联系 leishao251@gmail.com 领取 skill+教程包。当前仅提供 USD 9.90 一档（Dodo 单产品不支持双价，原 USD 5 教程版暂不单独售卖）。
-最新版本：更新至 2026-12-30（第20章）。
+最新版本：更新至 2026-12-31（第21章）。
